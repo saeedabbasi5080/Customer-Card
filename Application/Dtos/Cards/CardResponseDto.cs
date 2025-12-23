@@ -1,0 +1,26 @@
+﻿using Domain.Entity;
+using Domain.Enums;
+
+
+
+namespace Application.Dtos.Cards
+{
+    public class CardResponseDto
+    {
+        public Guid CardId { get; set; }
+        public Guid CustomerId { get; set; }
+        public string CardNumber { get; set; } = string.Empty;
+        public CardType CardType { get; set; }
+        public DateTime IssueDate { get; set; }
+        public DateTime ExpiryDate { get; set; }
+        public CardStatus CardStatus { get; set; }
+        public decimal DailyLimit { get; set; }
+        public decimal MonthlyLimit { get; set; }
+        public decimal Balance { get; set; }
+        public bool IsInternational { get; set; }
+        public DateTime CreatedAt { get; set; }
+        public DateTime UpdatedAt { get; set; }
+
+        public Customer Customer { get; set; } = null;
+    }
+}
